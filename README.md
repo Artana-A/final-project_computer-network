@@ -2,6 +2,10 @@
 
 This computer networking final project uses Cisco Packet Tracer to model a network for a smart university library and an AI-enabled digital knowledge hub. The included simulation lets you explore the network topology, inspect device configurations, and observe how traffic moves between devices.
 
+## Network topology
+
+![Cisco Packet Tracer logical topology showing the public, staff, server, and management VLANs](network-topology.png)
+
 ## Open the project in Cisco Packet Tracer
 
 1. Install Cisco Packet Tracer for your operating system. [Cisco Networking Academy installation guide](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/551467/2/Cisco_Packet_Tracer_Download_and_Installation_Instructions.pdf)
