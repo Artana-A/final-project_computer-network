@@ -20,3 +20,7 @@ This computer networking final project uses Cisco Packet Tracer to model a netwo
 5. Use the **Logical** workspace to view the topology. Select a device to inspect it, or switch to **Simulation** mode to follow packets through the network.
 
 If Packet Tracer reports a version mismatch, try opening the file with an updated version of the application.
+
+## Project presentation
+
+[Download the final project presentation (PDF)](Computer%20Network%20Final%20Project%20PPT.pdf)
