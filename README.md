@@ -1,6 +1,16 @@
+
 # Smart University Library & AI-Enabled Digital Knowledge Hub
 
 This computer networking final project uses Cisco Packet Tracer to model a network for a smart university library and an AI-enabled digital knowledge hub. The included simulation lets you explore the network topology, inspect device configurations, and observe how traffic moves between devices.
+
+## Team Members
+
+Group 1
+
+- Aisyah Putriarta Lenggu (2510512049)
+- Shabrina Hikmah Shafiyyah (2510512144)
+- Najwa Aulia (2510512129)
+- Maulida Nabil Alifah (2510512138)
 
 ## Network topology
 
@@ -25,11 +35,3 @@ If Packet Tracer reports a version mismatch, try opening the file with an update
 
 [Download the final project presentation (PDF)](Computer%20Network%20Final%20Project%20PPT.pdf)
 
-## Team Members
-
-Group 1
-
-- Aisyah Putriarta Lenggu
-- Shabrina Hikmah Shafiyyah
-- Najwa Aulia
-- Maulida Nabil Alifah
