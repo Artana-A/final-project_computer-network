@@ -24,3 +24,12 @@ If Packet Tracer reports a version mismatch, try opening the file with an update
 ## Project presentation
 
 [Download the final project presentation (PDF)](Computer%20Network%20Final%20Project%20PPT.pdf)
+
+## Team Members
+
+Group 1
+
+- Aisyah Putriarta Lenggu
+- Shabrina Hikmah Shafiyyah
+- Najwa Aulia
+- Maulida Nabil Alifah
