@@ -6,6 +6,11 @@ This computer networking final project uses Cisco Packet Tracer to model a netwo
 
 ![Cisco Packet Tracer logical topology showing the public, staff, server, and management VLANs](network-topology.png)
 
+- **VLAN 10 · Public** (`192.168.10.0/23`) gives students, lecturers, and guests access to the library portal and public catalogue from public PCs or Wi-Fi.
+- **VLAN 20 · Staff** (`192.168.20.0/24`) gives librarians access to the public portal and the staff application for loans, returns, and collection management.
+- **VLAN 30 · Servers** (`192.168.30.0/24`) hosts SRV1 for the library portal and DNS, and SRV2 for the staff application.
+- **VLAN 99 · Management** (`192.168.99.0/24`) gives IT administrators a dedicated network for managing devices from PC-ADMIN.
+
 ## Open the project in Cisco Packet Tracer
 
 1. Install Cisco Packet Tracer for your operating system. [Cisco Networking Academy installation guide](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/551467/2/Cisco_Packet_Tracer_Download_and_Installation_Instructions.pdf)
